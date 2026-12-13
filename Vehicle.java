@@ -25,10 +25,9 @@ public abstract class Vehicle
         this.status = "Available";
     }
 
-    // Abstract method overridden by Car and Bike (Polymorphism)
     public abstract double calculateTotalCost(int days, boolean withDriver);
 
-    // Getters and Setters (Encapsulation)
+    // Getters and Setters
     public String getPlateNo() 
 	{ 
            return plateNo; 
