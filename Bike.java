@@ -8,7 +8,6 @@ public class Bike extends Vehicle
     @Override
     public double calculateTotalCost(int days, boolean withDriver) 
     {
-        // Motorbikes do not allow a hired driver
         return getFixed100KmFee() + (days * getDailyRate());
     }
 }
