@@ -5,7 +5,7 @@ public class Car extends Vehicle
         super(plateNo,model,category,grade,year,mileage,transmission,dailyRate,fixed100KmFee);
     }
 
-    @Override
+    //Override
     public double calculateTotalCost(int days, boolean withDriver) 
     {
         double driverFee = 0.0;
