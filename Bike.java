@@ -4,7 +4,7 @@ public class Bike extends Vehicle
     {
         super(plateNo,model,"Motorbike",grade,year,mileage,transmission,dailyRate,fixed100KmFee);
     }
-    //Overload
+    //Override
     public double calculateTotalCost(int days,boolean withDriver) 
     {
         return getFixed100KmFee() + (days * getDailyRate());
